@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Upcoming Tournament</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      color: #fff;
+      text-align: center;
+      background: url('IMG-20260803-WA0004.jpg') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    header {
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 2.5em;
+      color: #ff4757;
+    }
+
+    #countdown {
+      font-size: 2em;
+      margin-top: 50px;
+      background: rgba(0,0,0,0.6);
+      display: inline-block;
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    footer {
+      background: rgba(0,0,0,0.6);
+      padding: 20px;
+      position: fixed;
+      bottom: 0;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎮 Upcoming Tournament</h1>
+    <p>Get ready for the FC 26 Championship!</p>
+      <nav>
+      <ul>
+        <li><a href="index.html">Home page</a></li>
+        <li><a href="hub-details.html">Hub details</details></a></li>
+        <li><a href="previous.html">Previous Tournaments</a></li>
+        <li><a href="Apply.html">Apply Online</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section>
+    <div id="countdown">Loading countdown...</div>
+  </section>
+ <section id="gallery">
+    <h2>FC 26</h2>
+    <div class="image-grid">
+      <img src="c:\Users\Sizwe's PC\Videos\IMG-20260803-WA0004.jpg" alt="FC 26 Championship">
+    </div>
+  </section>
+  <footer>
+    <p>&copy; 2026 Milano's Gaming Hub. All rights reserved.</p>
+    <p>ZWIDEFAM </p>
+  </footer>
+
+  <script>
+    // Set the date of the upcoming tournament
+    const tournamentDate = new Date("September 05, 2026 18:00:00").getTime();
+
+    // Update countdown every second
+    const timer = setInterval(function() {
+      const now = new Date().getTime();
+      const distance = tournamentDate - now;
+
+      // Time calculations
+      const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+      const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+      document.getElementById("countdown").innerHTML =
+        days + "d " + hours + "h " + minutes + "m " + seconds + "s ";
+
+      // If countdown is finished
+      if (distance < 0) {
+        clearInterval(timer);
+        document.getElementById("countdown").innerHTML = "Tournament Started!";
+      }
+    }, 1000);
+  </script>
+</body>
+</html>

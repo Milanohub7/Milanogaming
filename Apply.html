@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apply Online</title>
+  <link rel="stylesheet" href="styles.css">
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #121212;
+      color: #f5f5f5;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background: #1e1e1e;
+      padding: 20px;
+    }
+
+    h1 {
+      color: #ff4757;
+    }
+
+    form {
+      max-width: 500px;
+      margin: 40px auto;
+      background: rgba(0,0,0,0.7);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    form label {
+      display: block;
+      margin-top: 15px;
+      text-align: left;
+    }
+
+    form input, form select, form button {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: none;
+      border-radius: 5px;
+    }
+
+    form button {
+      background: #ff4757;
+      color: white;
+      cursor: pointer;
+      margin-top: 20px;
+    }
+
+    form button:hover {
+      background: #e84118;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>🎮 Apply for Upcoming Tournament</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home page</a></li>
+        <li><a href="hub-details.html">Hub details</details></a></li>
+        <li><a href="previous.html">Previous Tournaments</a></li>
+        <li><a href="upcoming.html">Upcoming Tournament</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <form action="https://formspree.io/f/mvkpzdoa" method="POST">
+    <label for="name">Full Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email Address:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="game">Select Tournament:</label>
+    <select id="game" name="game">
+      <option value="valorant">FC 26 Championship</option>
+      <option value="fortnite">Fortnite Royale</option>
+      <option value="tekken">Tekken Showdown</option>
+    </select>
+
+    <button type="submit">Apply Now</button>
+  </form>
+
+  <footer>
+    <p>&copy; 2026 Milano's Gaming Hub. All rights reserved.</p>
+    <p>ZWIDEFAM</p>
+  </footer>
+</body>
+</html>
